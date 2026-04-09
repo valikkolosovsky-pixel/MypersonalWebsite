@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Profile Page</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    width:100%;
+    height:120px;
+    border-bottom:1px solid #ccc;
+}
+
+.container{
+    display:flex;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+main{
+    flex:3;
+}
+
+.about{
+    display:flex;
+    gap:20px;
+}
+
+.text-block{
+    flex:2;
+    min-height:200px;
+}
+
+.photo-block{
+    flex:1;
+}
+
+.photo-block img{
+    width:285px;
+    height:200px;
+}
+
+aside{
+    flex:1;
+    margin-left:40px;
+}
+
+.sidebar-block{
+    margin-bottom:25px;
+}
+
+.sidebar-block h3{
+    border-bottom:1px solid #ccc;
+    padding-bottom:5px;
+}
+
+.sidebar-block a{
+    display:block;
+    text-decoration:none;
+    color:#2a5db0;
+    margin:5px 0;
+}
+
+.search-box{
+    margin-bottom:25px;
+}
+
+.search-box input{
+    width:80%;
+    padding:5px;
+}
+
+.search-box button{
+    padding:5px 8px;
+}
+
+footer{
+    height:80px;
+    border-top:1px solid #ccc;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Valentyn</h1>
+<p>My personal profile</p>
+</header>
+
+<div class="container">
+
+<main>
+
+<section class="about">
+
+<div class="text-block">
+
+<h2>About Me</h2>
+
+<p>
+Мене звати Валентин. Я цікавлюся програмуванням і веб-розробкою. Вмію працювати з мовою програмування Python та маю базові знання C++.
+</p>
+
+<p>
+Також я володію основами створення веб-сторінок за допомогою HTML та CSS. Зараз продовжую вивчати програмування та розвивати свої навички у сфері IT.
+</p>
+
+</div>
+
+<div class="photo-block">
+<img src="photo_2026-03-30_13-56-44.jpg" alt="my_photo">
+</div>
+
+</section>
+
+</main>
+
+<aside>
+
+<div class="search-box">
+<input type="text" placeholder="Search...">
+<button>🔍</button>
+</div>
+
+<div class="sidebar-block">
+<h3>Recent Comments</h3>
+<a href="#">Comment 1</a>
+<a href="#">Comment 2</a>
+</div>
+
+<div class="sidebar-block">
+<h3>Archives</h3>
+<a href="#">March 2026</a>
+<a href="#">February 2026</a>
+</div>
+
+<div class="sidebar-block">
+<h3>Categories</h3>
+<a href="#">Programming</a>
+<a href="#">Web Development</a>
+</div>
+
+<div class="sidebar-block">
+<h3>Meta</h3>
+<a href="#">Log in</a>
+<a href="#">Entries RSS</a>
+<a href="#">Comments RSS</a>
+<a href="#">WordPress.org</a>
+</div>
+
+</aside>
+
+</div>
+
+<footer>
+</footer>
+
+</body>
+</html>
